@@ -1,0 +1,6 @@
+# ninja log v5
+310	423	1796801095775050386	host_sim	3d53f17aaebf3d8d
+1	310	1796801095662400868	CMakeFiles/host_sim.dir/src/main.cpp.o	2157dab590d6cb14
+1	5	0	clean	a31eedcededa8236
+2	103	1796801095455405158	CMakeFiles/moving_average_test.dir/tests/moving_average_test.cpp.o	3b4750de49161c41
+103	152	1796801095504355657	moving_average_test	9fbc290d18a3bb0c

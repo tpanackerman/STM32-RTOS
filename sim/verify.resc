@@ -1,0 +1,7 @@
+mach create "stm32_rtos"
+machine LoadPlatformDescription $ORIGIN/stm32f103_hsi.repl
+sysbus LoadELF $ORIGIN/../build_stm32/firmware.elf
+
+sysbus.usart1 CreateFileBackend $ORIGIN/../build_stm32/uart_verify.log
+emulation RunFor "3"
+quit

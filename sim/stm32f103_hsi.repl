@@ -1,0 +1,15 @@
+using "platforms/cpus/stm32f103.repl"
+
+flash: @ { sysbus 0x0; sysbus 0x08000000 }
+    size: 0x10000
+
+sram:
+    size: 0x5000
+
+nvic:
+    systickFrequency: 8000000
+
+sysbus:
+    init:
+        // Keep the HSI-ready reset value without downloading the optional SVD.
+        Tag <0x40021000, 0x40021003> "RCC_CR" 0x0A020083

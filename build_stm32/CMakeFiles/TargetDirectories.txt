@@ -1,0 +1,3 @@
+/home/tpan/tpan_project/stm32_rtos/build_stm32/CMakeFiles/firmware.dir
+/home/tpan/tpan_project/stm32_rtos/build_stm32/CMakeFiles/edit_cache.dir
+/home/tpan/tpan_project/stm32_rtos/build_stm32/CMakeFiles/rebuild_cache.dir

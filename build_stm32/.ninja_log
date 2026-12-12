@@ -1,0 +1,7 @@
+# ninja log v5
+170	207	1796801094770419357	firmware.elf	bb0a8b0eedb1555
+1	37	1796801094600422882	CMakeFiles/firmware.dir/src/hal/startup.c.obj	268a26c50351d13e
+1	170	1796801094733420125	CMakeFiles/firmware.dir/src/main.cpp.obj	a7a8a581877bf18d
+1	5	0	clean	a31eedcededa8236
+2	40	1796801094603422820	CMakeFiles/firmware.dir/src/hal/uart.c.obj	ce5c6428c59fb6ce
+2	50	1796801094613422613	CMakeFiles/firmware.dir/src/kernel/rtos.c.obj	c182343b88ee4177
