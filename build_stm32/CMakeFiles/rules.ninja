@@ -52,7 +52,7 @@ rule CUSTOM_COMMAND
 # Rule for re-running cmake.
 
 rule RERUN_CMAKE
-  command = /usr/bin/cmake --regenerate-during-build -S/home/tpan/tpan_project/stm32_rtos -B/home/tpan/tpan_project/stm32_rtos/build_stm32
+  command = /usr/bin/cmake --regenerate-during-build -S/home/tpan/tpan_project/stm32_rtos/stm32_rtos_project -B/home/tpan/tpan_project/stm32_rtos/stm32_rtos_project/build_stm32
   description = Re-running CMake...
   generator = 1
 

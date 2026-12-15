@@ -1,10 +1,10 @@
-Start testing: Dec 09 14:49 +07
+Start testing: Dec 14 13:07 +07
 ----------------------------------------------------------
 1/2 Testing: host_sim_smoke
 1/2 Test: host_sim_smoke
-Command: "/home/tpan/tpan_project/stm32_rtos/build_host/host_sim" "--smoke"
-Directory: /home/tpan/tpan_project/stm32_rtos/build_host
-"host_sim_smoke" start time: Dec 09 14:49 +07
+Command: "/home/tpan/tpan_project/stm32_rtos/stm32_rtos_project/build_host/host_sim" "--smoke"
+Directory: /home/tpan/tpan_project/stm32_rtos/stm32_rtos_project/build_host
+"host_sim_smoke" start time: Dec 14 13:07 +07
 Output:
 ----------------------------------------------------------
 103,103
@@ -40,26 +40,26 @@ Output:
 -164,711
 -516,520
 <end of output>
-Test time =   0.00 sec
+Test time =   0.01 sec
 ----------------------------------------------------------
 Test Passed.
-"host_sim_smoke" end time: Dec 09 14:49 +07
+"host_sim_smoke" end time: Dec 14 13:07 +07
 "host_sim_smoke" time elapsed: 00:00:00
 ----------------------------------------------------------
 
 2/2 Testing: moving_average_filter
 2/2 Test: moving_average_filter
-Command: "/home/tpan/tpan_project/stm32_rtos/build_host/moving_average_test"
-Directory: /home/tpan/tpan_project/stm32_rtos/build_host
-"moving_average_filter" start time: Dec 09 14:49 +07
+Command: "/home/tpan/tpan_project/stm32_rtos/stm32_rtos_project/build_host/moving_average_test"
+Directory: /home/tpan/tpan_project/stm32_rtos/stm32_rtos_project/build_host
+"moving_average_filter" start time: Dec 14 13:07 +07
 Output:
 ----------------------------------------------------------
 <end of output>
 Test time =   0.00 sec
 ----------------------------------------------------------
 Test Passed.
-"moving_average_filter" end time: Dec 09 14:49 +07
+"moving_average_filter" end time: Dec 14 13:07 +07
 "moving_average_filter" time elapsed: 00:00:00
 ----------------------------------------------------------
 
-End testing: Dec 09 14:49 +07
+End testing: Dec 14 13:07 +07

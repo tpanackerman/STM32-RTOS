@@ -1,4 +1,4 @@
-# Install script for directory: /home/tpan/tpan_project/stm32_rtos
+# Install script for directory: /home/tpan/tpan_project/stm32_rtos/stm32_rtos_project
 
 # Set the install prefix
 if(NOT DEFINED CMAKE_INSTALL_PREFIX)
@@ -45,5 +45,5 @@ endif()
 
 string(REPLACE ";" "\n" CMAKE_INSTALL_MANIFEST_CONTENT
        "${CMAKE_INSTALL_MANIFEST_FILES}")
-file(WRITE "/home/tpan/tpan_project/stm32_rtos/build_stm32/${CMAKE_INSTALL_MANIFEST}"
+file(WRITE "/home/tpan/tpan_project/stm32_rtos/stm32_rtos_project/build_stm32/${CMAKE_INSTALL_MANIFEST}"
      "${CMAKE_INSTALL_MANIFEST_CONTENT}")
